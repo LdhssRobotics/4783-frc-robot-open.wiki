@@ -15,9 +15,7 @@
  * Turn off robot.
  * Disconnect USB-C or ethernet cable if applicable.
  * Reconnect flashed router (re-flash router if necessary).
-
 #
-
 ### Testing Code:
 
 ### On Practice Field
