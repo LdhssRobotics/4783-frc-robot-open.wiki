@@ -1,3 +1,12 @@
+### Merging Code to Github:
+* Make sure your code is commented.
+* Test your code with a mentor or programming lead
+* Pull code from github, in case there was an update.
+* Push your code to your github branch
+* You can submit a pull request once you’ve completed your branch and will not make changes.
+* A mentor or programming lead with then check your code for problems, like lack or comments, a bit of code that does nothing or give advice on a more efficient way to code a segment.
+* Once the mentor or lead sees no problem they will then merge your code and deal with any merge conflicts that may occur.
+#
 ### Commenting:
 * What the code in the file does. Should coincide with the name of the file. (Group/Class comments, basically a descriptive block)
 * Every segment of code should have a comment stating what it should be doing. (Use descriptive blocks here)
@@ -9,6 +18,7 @@
 * Not every line should have comments.
 #
 ### Testing Code:
+
 ### In Hallway
 * Tell a mentor programming lead that you are testing so they can help and verify that your code works. (for merging to Github).
 * Move robot into hallway.
