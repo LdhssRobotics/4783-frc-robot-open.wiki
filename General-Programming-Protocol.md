@@ -19,7 +19,7 @@
 * Disconnect from robot.
 * Return the robot into the classroom.
 
-### In Classroom:
+### In Classroom
 * Tell a mentor or programming lead that you are testing so they can help and verify that your code works. (for merging to Github).
 * Raise robot so wheels do not touch the ground. (Wood blocks are in the wood workshop and design class) Or use the test board.
 * Connect to robot/board using a router. (Wireless or wired, your choice)
