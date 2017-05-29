@@ -1,8 +1,8 @@
 ### Merging Code to Github:
 * Make sure your code is commented.
 * Test your code with a mentor or programming lead
-* Pull code from github, in case there was an update.
-* Push your code to your github branch
+* Pull code from Github, in case there was an update.
+* Push your code to your Github branch
 * You can submit a pull request once you’ve completed your branch and will not make changes.
 * A mentor or programming lead with then check your code for problems, like lack of comments, a bit of code that does nothing or give advice on a more efficient way to code a segment.
 * Once the mentor or lead sees no problem they will then merge your code and deal with any merge conflicts that may occur.
