@@ -24,7 +24,7 @@
 * Move robot into hallway.
 * Turn on robot.
 * Connect to robot using a router. (Wireless or wired, your choice)
-* Test your code.
+* Test your code after the robot is clear of people.
 * Turn off robot.
 * Disconnect from robot.
 * Return the robot into the classroom.
@@ -34,6 +34,6 @@
 * Raise robot so wheels do not touch the ground. (Wood blocks are in the wood workshop and design class) Or use the test board.
 * Connect to robot/board using a router. (Wireless or wired, your choice)
 * Turn on robot/board.
-* Test your code.
+* Test your code after the robot/board is clear of people.
 * Turn off robot/board.
 * Disconnect from robot.
