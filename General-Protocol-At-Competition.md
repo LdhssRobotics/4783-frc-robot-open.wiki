@@ -22,7 +22,7 @@
  * Maximum of 3 team members on the field.
  * Connect computer directly into the RoboRio (ethernet- preferably long cord).
  * Turn on robot.
- * Wait to connect, activate robot.
+ * Wait to connect, activate robot after people give it some space.
  * Test what you are their to test.
  * Turn off robot
  * Disconnect ethernet cable.
@@ -32,7 +32,7 @@
  * Ensure no one is working on the robot.
  * Connect computer directly into the RoboRio (ethernet- preferably long cord).
  * Turn on robot.
- * Wait to connect, activate robot.
+ * Wait to connect, activate robot once people stop touching it and give it space.
  * Test your code (Take care when interacting with the robot/don’t interact with the robot).
  * Turn off robot
  * Disconnect ethernet cable.
